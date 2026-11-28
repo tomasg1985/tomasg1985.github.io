@@ -34,7 +34,7 @@ Sitio web de comercio electrónico (*e-commerce*) para **Tecnostore** y su progr
 | **Ofertas y Destacados** | Lo Más Vendido, Liquidación, Lanzamientos |
 | **Club TecStore** | Inicio del Club, Beneficios, Cómo funciona, TecPuntos, Unirme al Club |
 
-## Información de contacto mostrada en el sitio
+## Información de contacto simulada mostrada en el sitio
 
 * **Dirección:** 1879 Quilmes - Buenos Aires B1879BTQ, Argentina
 * **Teléfono:** +54341464 5482
